@@ -4,9 +4,7 @@ WORKDIR /app
 
 COPY requirements.txt .
 
-RUN pip install --no-cache-dir --timeout 1000 numpy==1.26.4
-
-RUN pip install --no-cache-dir --timeout 1000 ultralytics opencv-python-headless fastapi uvicorn pandas
+RUN pip install --no-cache-dir --trusted-host pypi.org --trusted-host files.pythonhosted.org -r requirements.txt
 
 COPY . .
 
