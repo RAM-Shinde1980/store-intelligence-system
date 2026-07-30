@@ -80,19 +80,19 @@ store-intelligence-system/
 
 ## 🐳 Docker Architecture
 
-![Docker](docs/docker-architecture.png)
+![Docker](docs/Docker_Architecture_Diagram.png)
 
 ---
 
 ## 🗄 Database ER Diagram
 
-![ER Diagram](docs/er-diagram.png)
+![ER Diagram](docs/Database_ER_Diagram.png)
 
 ---
 
 ## ☁ Deployment Architecture
 
-![Deployment](docs/deployment.png)
+![Deployment](docs/Deployment_Architecture.png)
 
 ---
 
