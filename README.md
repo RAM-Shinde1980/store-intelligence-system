@@ -64,7 +64,41 @@ store-intelligence-system/
 ├── screenshots/
 └── README.md
 ```
+# 📐 System Design
 
+## 🏗️ System Architecture
+
+![Architecture](docs/architecture.png)
+
+---
+
+## 🔄 Workflow
+
+![Workflow](docs/workflow.png)
+
+---
+
+## 🐳 Docker Architecture
+
+![Docker](docs/docker-architecture.png)
+
+---
+
+## 🗄 Database ER Diagram
+
+![ER Diagram](docs/er-diagram.png)
+
+---
+
+## ☁ Deployment Architecture
+
+![Deployment](docs/deployment.png)
+
+---
+
+## 🔀 Data Flow Diagram
+
+![DFD](docs/dataflow.png)
 ---
 
 ## 🚀 Installation
