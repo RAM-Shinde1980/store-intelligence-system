@@ -1,117 +1,174 @@
-# 🛍️ Retail Intelligence System (AI CCTV Analytics)
+# 🛒 Store Intelligence System
 
-# AI Store Intelligence System
+> AI-powered retail analytics system using **YOLOv8**, **ByteTrack**, **FastAPI**, **Docker**, and **SQLite** for real-time customer tracking, occupancy monitoring, and business intelligence.
 
-## Overview
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-Ultralytics-red)
+![FastAPI](https://img.shields.io/badge/FastAPI-Framework-green)
+![Docker](https://img.shields.io/badge/Docker-Container-blue)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
-This project is an AI-powered Store Intelligence System developed for the Purplle Tech Challenge 2026 Round 2.
+---
 
-The system processes multi-camera CCTV footage and performs:
+## 📌 Overview
 
-* Person Detection
-* Multi-Camera Monitoring
-* Queue Detection
-* Zone Analytics
-* Heatmap Analytics
-* Real-Time Store Insights
+The **Store Intelligence System** is an AI-powered retail analytics platform that uses computer vision to monitor customer movement inside a retail store. It detects and tracks customers in real time, providing valuable business insights such as occupancy, customer flow, and store activity.
 
-## Technologies Used
+The project combines modern AI models with a scalable backend to help retailers make data-driven decisions.
 
-* Python
-* YOLOv8
-* OpenCV
-* FastAPI
-* Docker
-* Pandas
+---
 
-## Features
+## ✨ Features
 
-### Multi-Camera Pipeline
+- 🎯 Real-time customer detection using YOLOv8
+- 👥 Multi-object tracking with ByteTrack
+- 📊 Store occupancy monitoring
+- 📈 Customer analytics dashboard
+- ⚡ FastAPI backend
+- 🗄 SQLite database integration
+- 🐳 Docker support
+- 📹 Video stream processing
+- 📦 Modular and scalable architecture
 
-Supports multiple CCTV camera streams simultaneously.
+---
 
-### Person Detection
+## 🛠 Tech Stack
 
-YOLOv8-based real-time person detection.
+| Category | Technology |
+|----------|------------|
+| Language | Python 3.12 |
+| AI Model | YOLOv8 |
+| Tracking | ByteTrack |
+| Backend | FastAPI |
+| Database | SQLite |
+| Containerization | Docker |
+| Computer Vision | OpenCV |
+| Deep Learning | PyTorch |
 
-### Queue Analytics
+---
 
-Detects queue formation and customer crowding.
+## 📂 Project Structure
 
-### Zone Analytics
-
-Tracks customer movement across different store zones.
-
-### Heatmap Generation
-
-Generates store activity heatmaps.
-
-## Project Structure
-
-pipeline/
-analytics/
-api/
-data/
-
-## Run Locally
-
-```bash
-python pipeline/run_pipeline.py
+```
+store-intelligence-system/
+│
+├── app.py
+├── requirements.txt
+├── Dockerfile
+├── docker-compose.yml
+├── tracker.py
+├── database/
+├── models/
+├── templates/
+├── static/
+├── screenshots/
+└── README.md
 ```
 
-## Docker Support
-
-Docker configuration included for containerized deployment.
-
-## Challenge Submission
-
-Built for Purplle Tech Challenge 2026 Round 2.
-
-
-## 🚀 Overview
-This project analyzes retail CCTV video using AI to detect people, track movement, and generate real-time store analytics.
-
 ---
 
-## 🧠 Features
-- Person detection using YOLOv8
-- Multi-object tracking (ByteTrack)
-- Entry / Exit detection
-- Dwell time calculation
-- Real-time analytics dashboard
-- REST API backend (FastAPI)
-- Dockerized deployment
+## 🚀 Installation
 
----
+### Clone Repository
 
-## 🏗️ Architecture
-
-Video → YOLOv8 → Tracking → Event Engine → FastAPI → Streamlit Dashboard
-
----
-
-## 🚀 How to Run
-
-### Using Docker
 ```bash
-docker-compose up --build
+git clone https://github.com/RAM-Shinde1980/store-intelligence-system.git
+cd store-intelligence-system
+```
 
-# Store Intelligence System
+### Create Virtual Environment
 
-AI-powered retail analytics system using YOLOv8.
+```bash
+py -3.12 -m venv venv
+```
 
-Features:
-- Multi-camera analytics
-- Person tracking
-- Queue detection
-- Zone analytics
-- Heatmap analytics
-- FastAPI backend
-- Docker deployment
+### Activate Virtual Environment
 
-Tech Stack:
-- Python
-- YOLOv8
-- OpenCV
-- FastAPI
-- Docker
+**Windows**
+
+```bash
+venv\Scripts\activate
+```
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## ▶ Run the Project
+
+```bash
+python app.py
+```
+
+---
+
+## 🐳 Run with Docker
+
+Build and start the project:
+
+```bash
+docker compose up --build
+```
+
+Stop the containers:
+
+```bash
+docker compose down
+```
+
+---
+
+## 📊 Future Enhancements
+
+- Customer heatmap visualization
+- Sales prediction dashboard
+- Queue management
+- Face recognition (optional)
+- Cloud deployment (AWS/Azure)
+- Power BI integration
+- Mobile dashboard
+
+---
+
+## 🎯 Applications
+
+- Retail Analytics
+- Shopping Malls
+- Supermarkets
+- Smart Stores
+- Customer Behaviour Analysis
+- Occupancy Monitoring
+
+---
+
+## 📸 Screenshots
+
+> Add screenshots here.
+
+Example:
+
+```
+screenshots/
+│
+├── dashboard.png
+├── detection.png
+├── analytics.png
+├── docker.png
+```
+
+---
+
+## 👨‍💻 Author
+
+**Ramji Vinayak Shinde**
+
+- LinkedIn: https://www.linkedin.com/in/ramji-shinde-a3b52a220
+- GitHub: https://github.com/RAM-Shinde1980
+
+---
+
+## ⭐ If you found this project useful, please consider giving it a Star.
